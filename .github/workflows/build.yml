@@ -14,15 +14,15 @@ permissions:
 
 jobs:
   Build:
-    uses: microsoft/digitalworkplace-workflows/.github/workflows/build.yml@v3.3
+    uses: microsoft/digitalworkplace-workflows/.github/workflows/build.yml@3c9e02db39d42cc82e0c91c5ce46313823cdcf3e # v3.3
     with:
      project-to-build: "QueryBuilder/QueryBuilder.csproj"
      project-to-test: "QueryBuilder.Test/QueryBuilder.Test.csproj"
 
   Pack:
-    uses: microsoft/digitalworkplace-workflows/.github/workflows/pack.yml@v3.1
+    uses: microsoft/digitalworkplace-workflows/.github/workflows/pack.yml@45f00a441bab034fc4fd910f9be3a850367465d0 # v3.1
     with:
       project-to-pack: "QueryBuilder/QueryBuilder.csproj"
 
   Scan:
-    uses: microsoft/digitalworkplace-workflows/.github/workflows/scan.yml@v3.1
+    uses: microsoft/digitalworkplace-workflows/.github/workflows/scan.yml@45f00a441bab034fc4fd910f9be3a850367465d0 # v3.1

@@ -12,16 +12,16 @@ permissions:
 
 jobs:
   Pack:
-    uses: microsoft/digitalworkplace-workflows/.github/workflows/pack.yml@v3.1
+    uses: microsoft/digitalworkplace-workflows/.github/workflows/pack.yml@45f00a441bab034fc4fd910f9be3a850367465d0 # v3.1
     with:
       project-to-pack: "QueryBuilder/QueryBuilder.csproj"
 
   Sign:
     needs: Pack
-    uses: microsoft/digitalworkplace-workflows/.github/workflows/sign.yml@v3.1
+    uses: microsoft/digitalworkplace-workflows/.github/workflows/sign.yml@45f00a441bab034fc4fd910f9be3a850367465d0 # v3.1
     secrets: inherit
 
   Publish:
     needs: [Pack, Sign]
-    uses: microsoft/digitalworkplace-workflows/.github/workflows/publish.yml@v3.1
+    uses: microsoft/digitalworkplace-workflows/.github/workflows/publish.yml@45f00a441bab034fc4fd910f9be3a850367465d0 # v3.1
     secrets: inherit
